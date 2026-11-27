@@ -128,3 +128,179 @@ dialog{border:1px solid var(--line);background:var(--paper);color:var(--ink);wid
   .case-filters button{font-size:.9375rem}
   .case-card h3{font-size:1.3125rem}
 }
+
+
+/* Refreshing light-blue (淡青系) theme override */
+:root {
+  --ink: #1a365d;
+  --muted: #4a647d;
+  --green: #2b6cb0;
+  --paper: #f8fbfe;
+  --line: #cbdbe8;
+  --copper: #63b3ed;
+  --accent-blue: #2b6cb0;
+  --sky-soft: #eaf3fc;
+  --sky-card: #f0f6fc;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+::selection {
+  background: #bee3f8;
+}
+
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline-color: var(--accent-blue);
+}
+
+.site-header {
+  background: rgba(248, 251, 254, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom-color: var(--line);
+}
+
+.brand-mark {
+  display: block;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+}
+
+.site-header nav > a:hover {
+  color: var(--accent-blue);
+}
+
+.site-header nav .nav-contact {
+  background: var(--ink);
+  color: #fff;
+  border-bottom: 3px solid var(--copper);
+  padding-bottom: 9px;
+}
+
+.site-header nav .nav-contact:hover {
+  background: var(--accent-blue);
+  color: #fff;
+}
+
+/* Airy, refreshing light-blue Hero */
+.hero.section-shell {
+  background: linear-gradient(135deg, #e6f2fc 0%, #f4f9fe 100%);
+  color: var(--ink);
+  border-bottom: 3px solid #90cdf4;
+}
+
+.hero-description,
+.hero-location {
+  color: var(--muted);
+}
+
+.hero .button-primary {
+  background: var(--ink);
+  color: #fff;
+}
+
+.hero .button-primary:hover {
+  background: var(--accent-blue);
+}
+
+.hero .text-link {
+  border-bottom-color: var(--accent-blue);
+  color: var(--ink);
+}
+
+.hero .text-link:hover {
+  color: var(--accent-blue);
+}
+
+.hero a:focus-visible {
+  outline-color: var(--accent-blue);
+}
+
+/* Tabs & Solutions */
+.topic-tabs button[aria-selected="true"] {
+  border-bottom-color: var(--accent-blue);
+  color: var(--ink);
+}
+
+.topic-tabs button:hover {
+  color: var(--accent-blue);
+}
+
+/* Case Studies */
+.case-section {
+  background: var(--sky-card);
+}
+
+.case-card > button:hover {
+  background: #e2eef9;
+}
+
+.case-filters button.active {
+  border-bottom-color: var(--accent-blue);
+}
+
+.case-grid,
+.case-card:last-child {
+  border-color: #b8cde0;
+}
+
+/* About & Profile */
+.about-section {
+  background: var(--sky-soft);
+}
+
+.profile-card {
+  border-top-color: var(--accent-blue);
+}
+
+.profile-links a:hover {
+  color: var(--accent-blue);
+}
+
+/* Contact Section */
+.contact-section {
+  background: linear-gradient(135deg, #1a365d 0%, #234e7c 100%);
+  color: var(--paper);
+  border-top: 4px solid var(--copper);
+}
+
+.contact-intro > div > p,
+.contact-action .contact-requirements,
+.contact-form > p {
+  color: #d6e6f5;
+}
+
+.contact-action .button {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.contact-action .button:hover {
+  background: #e6f2fc;
+}
+
+.contact-external:hover {
+  color: #90cdf4;
+}
+
+.contact-section a:focus-visible,
+.contact-section button:focus-visible {
+  outline-color: #90cdf4;
+}
+
+.contact-form {
+  border-color: #4a76a8;
+}
+
+@media (max-width: 800px) {
+  .brand-mark {
+    width: 38px;
+    height: 38px;
+  }
+}
